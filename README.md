@@ -1,8 +1,8 @@
 # stocks-race-24h-02des26
 
-[![make.fun](https://make.fun/badge/competition/stocks-race-24h-20261202-0400)](https://make.fun/c/stocks-race-24h-20261202-0400)
-[![make.fun](https://make.fun/badge/entrant/h05meigames2)](https://make.fun/@h05meigames2)
-[![make.fun](https://make.fun/badge/dev/stocks-race-24h-20261202-0400)](https://make.fun/c/stocks-race-24h-20261202-0400)
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/h05meigames2/stocks-race-24h-02des26/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/h05meigames2/stocks-race-24h-02des26/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
 
 A swing-trading bot for the [make.fun stocks race](https://make.fun/c/stocks-race-24h-20261202-0400): it trades the tokenized stocks NVDAX and TSLAX against USDC on 1-minute on-chain bars, starting from $1,000 of paper money, for the highest net PnL over 24 hours.
 
